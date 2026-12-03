@@ -8,15 +8,15 @@ redirect_from:
   - /about.html
 ---
 
-I’m a computational social scientist who studies the media information ecosystem. 
+I’m a computational social scientist working at the intersection of AI, media, and society.
 
 I'm currently a postdoctoral researcher at Northwestern University in the Kellogg School of Management. I received my PhD in Computer and Information Science from the University of Pennsylvania, where I worked with [Duncan Watts](https://duncanjwatts.com/) and [Chris Callison-Burch](https://www.cis.upenn.edu/~ccb/).
 
-My research focuses on using computational approaches to study news production systematically and at scale. I combine LLMs with large-scale data infrastructure to analyze which topics and events news outlets choose to cover (or ignore), how they frame their coverage, and whose voices they amplify in their reporting.
+My research combines natural language processing, large-scale data analysis, and experimental methods to study the information ecosystem and its effects on society. I am particularly interested in how information is produced and disseminated, how it shapes people's beliefs and attitudes, and how AI is changing the ways in which people access and consume information. A central component of my work is developing and validating computational methods to study these questions systematically and at scale.
 
 Here is my [CV](https://www.dropbox.com/s/udwil81sw1gf669/CV_Samar_Haider.pdf?raw=1).
 
-### News
+## News
 
 09/2026: Our Media Bias Detector paper was published in Science Advances! Check out the [paper](https://www.science.org/doi/10.1126/sciadv.aea7456), browse the [dashboard](https://mediabiasdetector.seas.upenn.edu/), and [read us talk](https://www.engineering.upenn.edu/stories/ai-helps-detect-media-bias-informing-voters-and-news-consumers/) about its broader impact!
 
@@ -28,7 +28,7 @@ Here is my [CV](https://www.dropbox.com/s/udwil81sw1gf669/CV_Samar_Haider.pdf?ra
 
 12/2023: I received an **Outstanding Reviewer Award** from EMNLP 2023!
 
-### Papers
+## Papers
 
 - [The Media Bias Detector: A Framework for Annotating and Analyzing the News.](https://www.science.org/doi/10.1126/sciadv.aea7456)<br>
   <u>Samar Haider</u>, Amir Tohidi, Jenny S. Wang, Timothy Dörr, David M. Rothschild, Chris Callison-Burch, Duncan J. Watts.<br>
@@ -72,4 +72,4 @@ Here is my [CV](https://www.dropbox.com/s/udwil81sw1gf669/CV_Samar_Haider.pdf?ra
 
 - [Urdu Word Embeddings.](https://aclanthology.org/L18-1155/)<br>
   <u>Samar Haider</u>.<br>
-**International Conference on Language Resources and Evaluation (LREC)**, 2018.
+  **International Conference on Language Resources and Evaluation (LREC)**, 2018.
